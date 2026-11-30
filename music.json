@@ -1,22 +1,22 @@
 {
-  "track": "After Dark",
-  "artist": "Mr.Kitty",
-  "album": "TIME",
-  "cover": "https://lastfm-img.freetls.fastly.net/i/u/300x300/4b7910688fddfddc9c8ff4fec56f4be2.jpg",
+  "track": "I Love You So",
+  "artist": "The Walters",
+  "album": "I Love You So",
+  "cover": "https://lastfm-img.freetls.fastly.net/i/u/300x300/686c35ea21f51f4a596f912eb392d10b.jpg",
   "images": {
-    "small": "https://lastfm-img.freetls.fastly.net/i/u/34s/4b7910688fddfddc9c8ff4fec56f4be2.jpg",
-    "medium": "https://lastfm-img.freetls.fastly.net/i/u/64s/4b7910688fddfddc9c8ff4fec56f4be2.jpg",
-    "large": "https://lastfm-img.freetls.fastly.net/i/u/174s/4b7910688fddfddc9c8ff4fec56f4be2.jpg",
-    "extralarge": "https://lastfm-img.freetls.fastly.net/i/u/300x300/4b7910688fddfddc9c8ff4fec56f4be2.jpg"
+    "small": "https://lastfm-img.freetls.fastly.net/i/u/34s/686c35ea21f51f4a596f912eb392d10b.jpg",
+    "medium": "https://lastfm-img.freetls.fastly.net/i/u/64s/686c35ea21f51f4a596f912eb392d10b.jpg",
+    "large": "https://lastfm-img.freetls.fastly.net/i/u/174s/686c35ea21f51f4a596f912eb392d10b.jpg",
+    "extralarge": "https://lastfm-img.freetls.fastly.net/i/u/300x300/686c35ea21f51f4a596f912eb392d10b.jpg"
   },
   "playing": false,
-  "timestamp": "30 Nov 2026, 07:20",
-  "uts": "1796023224",
-  "url": "https://www.last.fm/music/Mr.Kitty/_/After+Dark",
+  "timestamp": "30 Nov 2026, 19:45",
+  "uts": "1796067937",
+  "url": "https://www.last.fm/music/The+Walters/_/I+Love+You+So",
   "artist_url": "",
   "album_url": "",
-  "loved": false,
-  "playcount": 43,
-  "duration": 257000,
-  "generated": "2026-11-30T09:19:40.060140+00:00"
+  "loved": true,
+  "playcount": 94,
+  "duration": 160000,
+  "generated": "2026-11-30T22:43:10.825825+00:00"
 }
