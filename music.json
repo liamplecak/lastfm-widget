@@ -1,22 +1,22 @@
 {
-  "track": "I Love You So",
-  "artist": "The Walters",
-  "album": "I Love You So",
-  "cover": "https://lastfm-img.freetls.fastly.net/i/u/300x300/686c35ea21f51f4a596f912eb392d10b.jpg",
+  "track": "Kutmuziek",
+  "artist": "Joost",
+  "album": "Kutmuziek",
+  "cover": "https://lastfm-img.freetls.fastly.net/i/u/300x300/904fa3fc586420e0ff26fc7ccc67abe7.png",
   "images": {
-    "small": "https://lastfm-img.freetls.fastly.net/i/u/34s/686c35ea21f51f4a596f912eb392d10b.jpg",
-    "medium": "https://lastfm-img.freetls.fastly.net/i/u/64s/686c35ea21f51f4a596f912eb392d10b.jpg",
-    "large": "https://lastfm-img.freetls.fastly.net/i/u/174s/686c35ea21f51f4a596f912eb392d10b.jpg",
-    "extralarge": "https://lastfm-img.freetls.fastly.net/i/u/300x300/686c35ea21f51f4a596f912eb392d10b.jpg"
+    "small": "https://lastfm-img.freetls.fastly.net/i/u/34s/904fa3fc586420e0ff26fc7ccc67abe7.png",
+    "medium": "https://lastfm-img.freetls.fastly.net/i/u/64s/904fa3fc586420e0ff26fc7ccc67abe7.png",
+    "large": "https://lastfm-img.freetls.fastly.net/i/u/174s/904fa3fc586420e0ff26fc7ccc67abe7.png",
+    "extralarge": "https://lastfm-img.freetls.fastly.net/i/u/300x300/904fa3fc586420e0ff26fc7ccc67abe7.png"
   },
   "playing": false,
-  "timestamp": "30 Nov 2026, 19:45",
-  "uts": "1796067937",
-  "url": "https://www.last.fm/music/The+Walters/_/I+Love+You+So",
+  "timestamp": "03 Dec 2026, 00:46",
+  "uts": "1796258803",
+  "url": "https://www.last.fm/music/Joost/_/Kutmuziek",
   "artist_url": "",
   "album_url": "",
-  "loved": true,
-  "playcount": 94,
-  "duration": 160000,
-  "generated": "2026-12-02T09:03:48.231541+00:00"
+  "loved": false,
+  "playcount": 22,
+  "duration": 122000,
+  "generated": "2026-12-03T11:22:53.313118+00:00"
 }
