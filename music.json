@@ -2,12 +2,12 @@
   "track": "Between You and Me",
   "artist": "Lemon Demon",
   "album": "Hip to the Javabean",
-  "cover": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
+  "cover": "https://lastfm-img.freetls.fastly.net/i/u/300x300/fcd9c07b4107c6c0fdbbf35ae693296f.jpg",
   "images": {
-    "small": "https://lastfm-img.freetls.fastly.net/i/u/34s/2a96cbd8b46e442fc41c2b86b821562f.png",
-    "medium": "https://lastfm-img.freetls.fastly.net/i/u/64s/2a96cbd8b46e442fc41c2b86b821562f.png",
-    "large": "https://lastfm-img.freetls.fastly.net/i/u/174s/2a96cbd8b46e442fc41c2b86b821562f.png",
-    "extralarge": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
+    "small": "https://lastfm-img.freetls.fastly.net/i/u/34s/fcd9c07b4107c6c0fdbbf35ae693296f.jpg",
+    "medium": "https://lastfm-img.freetls.fastly.net/i/u/64s/fcd9c07b4107c6c0fdbbf35ae693296f.jpg",
+    "large": "https://lastfm-img.freetls.fastly.net/i/u/174s/fcd9c07b4107c6c0fdbbf35ae693296f.jpg",
+    "extralarge": "https://lastfm-img.freetls.fastly.net/i/u/300x300/fcd9c07b4107c6c0fdbbf35ae693296f.jpg"
   },
   "playing": false,
   "timestamp": "04 Dec 2026, 04:19",
@@ -18,5 +18,5 @@
   "loved": false,
   "playcount": 11,
   "duration": 229000,
-  "generated": "2026-12-04T07:20:51.445446+00:00"
+  "generated": "2026-12-04T16:12:26.100627+00:00"
 }
