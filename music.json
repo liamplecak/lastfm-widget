@@ -1,22 +1,22 @@
 {
-  "track": "Mama's Gun",
-  "artist": "Glass Animals",
-  "album": "How to Be a Human Being",
-  "cover": "https://lastfm-img.freetls.fastly.net/i/u/300x300/05646a91f163b15d9f08642bbe170abf.jpg",
+  "track": "Using You",
+  "artist": "Mars Argo",
+  "album": "Using You",
+  "cover": "https://lastfm-img.freetls.fastly.net/i/u/300x300/7fd2d1e88ee5bfe4bbd22d50f035850d.jpg",
   "images": {
-    "small": "https://lastfm-img.freetls.fastly.net/i/u/34s/05646a91f163b15d9f08642bbe170abf.jpg",
-    "medium": "https://lastfm-img.freetls.fastly.net/i/u/64s/05646a91f163b15d9f08642bbe170abf.jpg",
-    "large": "https://lastfm-img.freetls.fastly.net/i/u/174s/05646a91f163b15d9f08642bbe170abf.jpg",
-    "extralarge": "https://lastfm-img.freetls.fastly.net/i/u/300x300/05646a91f163b15d9f08642bbe170abf.jpg"
+    "small": "https://lastfm-img.freetls.fastly.net/i/u/34s/7fd2d1e88ee5bfe4bbd22d50f035850d.jpg",
+    "medium": "https://lastfm-img.freetls.fastly.net/i/u/64s/7fd2d1e88ee5bfe4bbd22d50f035850d.jpg",
+    "large": "https://lastfm-img.freetls.fastly.net/i/u/174s/7fd2d1e88ee5bfe4bbd22d50f035850d.jpg",
+    "extralarge": "https://lastfm-img.freetls.fastly.net/i/u/300x300/7fd2d1e88ee5bfe4bbd22d50f035850d.jpg"
   },
   "playing": false,
-  "timestamp": "06 Dec 2026, 17:16",
-  "uts": "1796577361",
-  "url": "https://www.last.fm/music/Glass+Animals/_/Mama%27s+Gun",
+  "timestamp": "07 Dec 2026, 05:45",
+  "uts": "1796622339",
+  "url": "https://www.last.fm/music/Mars+Argo/_/Using+You",
   "artist_url": "",
   "album_url": "",
-  "loved": true,
-  "playcount": 223,
-  "duration": 266000,
-  "generated": "2026-12-07T00:51:04.568128+00:00"
+  "loved": false,
+  "playcount": 62,
+  "duration": 227000,
+  "generated": "2026-12-07T09:18:24.105922+00:00"
 }
