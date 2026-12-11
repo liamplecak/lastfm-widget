@@ -1,22 +1,22 @@
 {
-  "track": "Rawnald Gregory Erickson the Second",
-  "artist": "Starfucker",
-  "album": "Starfucker",
-  "cover": "https://lastfm-img.freetls.fastly.net/i/u/300x300/3216cf2b9634dfd743432c2b9b0ba7b7.jpg",
+  "track": "All Night Forever",
+  "artist": "TWRP",
+  "album": "Return To Wherever",
+  "cover": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2e2431faab79d7dfa52e7ea4cd8f3556.jpg",
   "images": {
-    "small": "https://lastfm-img.freetls.fastly.net/i/u/34s/3216cf2b9634dfd743432c2b9b0ba7b7.jpg",
-    "medium": "https://lastfm-img.freetls.fastly.net/i/u/64s/3216cf2b9634dfd743432c2b9b0ba7b7.jpg",
-    "large": "https://lastfm-img.freetls.fastly.net/i/u/174s/3216cf2b9634dfd743432c2b9b0ba7b7.jpg",
-    "extralarge": "https://lastfm-img.freetls.fastly.net/i/u/300x300/3216cf2b9634dfd743432c2b9b0ba7b7.jpg"
+    "small": "https://lastfm-img.freetls.fastly.net/i/u/34s/2e2431faab79d7dfa52e7ea4cd8f3556.jpg",
+    "medium": "https://lastfm-img.freetls.fastly.net/i/u/64s/2e2431faab79d7dfa52e7ea4cd8f3556.jpg",
+    "large": "https://lastfm-img.freetls.fastly.net/i/u/174s/2e2431faab79d7dfa52e7ea4cd8f3556.jpg",
+    "extralarge": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2e2431faab79d7dfa52e7ea4cd8f3556.jpg"
   },
-  "playing": false,
-  "timestamp": "10 Dec 2026, 06:13",
-  "uts": "1796883233",
-  "url": "https://www.last.fm/music/Starfucker/_/Rawnald+Gregory+Erickson+the+Second",
+  "playing": true,
+  "timestamp": "",
+  "uts": null,
+  "url": "https://www.last.fm/music/TWRP/_/All+Night+Forever",
   "artist_url": "",
   "album_url": "",
   "loved": false,
-  "playcount": 22,
-  "duration": 173000,
-  "generated": "2026-12-10T07:53:42.882865+00:00"
+  "playcount": 132,
+  "duration": 288000,
+  "generated": "2026-12-11T00:56:52.347514+00:00"
 }
