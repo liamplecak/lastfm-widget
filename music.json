@@ -1,22 +1,22 @@
 {
-  "track": "All Night Forever",
-  "artist": "TWRP",
-  "album": "Return To Wherever",
-  "cover": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2e2431faab79d7dfa52e7ea4cd8f3556.jpg",
+  "track": "Love/Paranoia",
+  "artist": "Tame Impala",
+  "album": "Currents",
+  "cover": "https://lastfm-img.freetls.fastly.net/i/u/300x300/dd45b0438a315aed98b5830aa2fc43c5.jpg",
   "images": {
-    "small": "https://lastfm-img.freetls.fastly.net/i/u/34s/2e2431faab79d7dfa52e7ea4cd8f3556.jpg",
-    "medium": "https://lastfm-img.freetls.fastly.net/i/u/64s/2e2431faab79d7dfa52e7ea4cd8f3556.jpg",
-    "large": "https://lastfm-img.freetls.fastly.net/i/u/174s/2e2431faab79d7dfa52e7ea4cd8f3556.jpg",
-    "extralarge": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2e2431faab79d7dfa52e7ea4cd8f3556.jpg"
+    "small": "https://lastfm-img.freetls.fastly.net/i/u/34s/dd45b0438a315aed98b5830aa2fc43c5.jpg",
+    "medium": "https://lastfm-img.freetls.fastly.net/i/u/64s/dd45b0438a315aed98b5830aa2fc43c5.jpg",
+    "large": "https://lastfm-img.freetls.fastly.net/i/u/174s/dd45b0438a315aed98b5830aa2fc43c5.jpg",
+    "extralarge": "https://lastfm-img.freetls.fastly.net/i/u/300x300/dd45b0438a315aed98b5830aa2fc43c5.jpg"
   },
   "playing": false,
-  "timestamp": "11 Dec 2026, 01:15",
-  "uts": "1796951724",
-  "url": "https://www.last.fm/music/TWRP/_/All+Night+Forever",
+  "timestamp": "12 Dec 2026, 04:57",
+  "uts": "1797051471",
+  "url": "https://www.last.fm/music/Tame+Impala/_/Love%2FParanoia",
   "artist_url": "",
   "album_url": "",
   "loved": false,
-  "playcount": 137,
-  "duration": 288000,
-  "generated": "2026-12-11T16:03:37.177866+00:00"
+  "playcount": 66,
+  "duration": 222000,
+  "generated": "2026-12-12T08:10:00.312420+00:00"
 }
