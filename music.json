@@ -9,14 +9,14 @@
     "large": "https://lastfm-img.freetls.fastly.net/i/u/174s/57b141ab9179e3d30267fc49a8808c56.jpg",
     "extralarge": "https://lastfm-img.freetls.fastly.net/i/u/300x300/57b141ab9179e3d30267fc49a8808c56.jpg"
   },
-  "playing": true,
-  "timestamp": "",
-  "uts": null,
+  "playing": false,
+  "timestamp": "20 Dec 2026, 00:11",
+  "uts": "1797725489",
   "url": "https://www.last.fm/music/Jukebox+the+Ghost/_/Under+My+Skin",
   "artist_url": "",
   "album_url": "",
   "loved": false,
-  "playcount": 46,
+  "playcount": 49,
   "duration": 200000,
-  "generated": "2026-12-19T23:10:19.159388+00:00"
+  "generated": "2026-12-20T01:57:38.800270+00:00"
 }
