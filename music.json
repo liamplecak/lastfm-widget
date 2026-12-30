@@ -1,22 +1,22 @@
 {
-  "track": "Pork Soda",
-  "artist": "Glass Animals",
-  "album": "How to Be a Human Being",
-  "cover": "https://lastfm-img.freetls.fastly.net/i/u/300x300/05646a91f163b15d9f08642bbe170abf.jpg",
+  "track": "Nangs",
+  "artist": "Tame Impala",
+  "album": "Currents",
+  "cover": "https://lastfm-img.freetls.fastly.net/i/u/300x300/dd45b0438a315aed98b5830aa2fc43c5.jpg",
   "images": {
-    "small": "https://lastfm-img.freetls.fastly.net/i/u/34s/05646a91f163b15d9f08642bbe170abf.jpg",
-    "medium": "https://lastfm-img.freetls.fastly.net/i/u/64s/05646a91f163b15d9f08642bbe170abf.jpg",
-    "large": "https://lastfm-img.freetls.fastly.net/i/u/174s/05646a91f163b15d9f08642bbe170abf.jpg",
-    "extralarge": "https://lastfm-img.freetls.fastly.net/i/u/300x300/05646a91f163b15d9f08642bbe170abf.jpg"
+    "small": "https://lastfm-img.freetls.fastly.net/i/u/34s/dd45b0438a315aed98b5830aa2fc43c5.jpg",
+    "medium": "https://lastfm-img.freetls.fastly.net/i/u/64s/dd45b0438a315aed98b5830aa2fc43c5.jpg",
+    "large": "https://lastfm-img.freetls.fastly.net/i/u/174s/dd45b0438a315aed98b5830aa2fc43c5.jpg",
+    "extralarge": "https://lastfm-img.freetls.fastly.net/i/u/300x300/dd45b0438a315aed98b5830aa2fc43c5.jpg"
   },
   "playing": false,
-  "timestamp": "28 Dec 2026, 15:28",
-  "uts": "1798471690",
-  "url": "https://www.last.fm/music/Glass+Animals/_/Pork+Soda",
+  "timestamp": "30 Dec 2026, 10:18",
+  "uts": "1798625915",
+  "url": "https://www.last.fm/music/Tame+Impala/_/Nangs",
   "artist_url": "",
   "album_url": "",
-  "loved": true,
-  "playcount": 229,
-  "duration": 253000,
-  "generated": "2026-12-30T06:37:50.905747+00:00"
+  "loved": false,
+  "playcount": 31,
+  "duration": 107000,
+  "generated": "2026-12-30T14:41:19.642382+00:00"
 }
